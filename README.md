@@ -106,15 +106,16 @@ browse through may be untrustworthy — treat outputs as unreliable network
 hops, not as privacy tools. Verify against your own policies before use.
 
 <!-- DYN-STATS:BEGIN (auto-refreshed by fetch_update.py) -->
-**Last run:** 2026-12-16 09:09 UTC · **sources ok:** 30/31 · **unique endpoints found:** 187,348 · runtime 2433s
+**Last run:** 2026-12-16 21:40 UTC · **sources ok:** 30/31 · **unique endpoints found:** 187,484 · runtime 2446s
 
 | list | verified count |
 |---|---|
-| | `http.txt` | 1399 ||
-| `https.txt` | 417 ||
-| `socks5.txt` | 498 ||
-| `socks4.txt` | 589 | |
+| | `http.txt` | 1933 ||
+| `https.txt` | 813 ||
+| `socks5.txt` | 511 ||
+| `socks4.txt` | 612 | |
 <!-- DYN-STATS:END -->
+
 
 
 
